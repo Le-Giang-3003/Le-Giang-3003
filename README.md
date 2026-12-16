@@ -1,9 +1,10 @@
 # 🤍 Hi, I'm Lê Giang:
-🌱 I’m currently studying **Software Engineering** at FPT University, Ho Chi Minh.  <br>💻 I mainly work with **.NET / C#**, and I enjoy building applications with clean architecture and good practices.  <br><br>👯 I’m looking to collaborate on **.NET projects** and open-source contributions.  <br>🎮 In my free time, I love playing video games — feel free to connect with me on **[Steam](https://steamcommunity.com/profiles/76561199210962425/)**!  
+🌱 I’m currently studying **Software Engineering** at FPT University, Ho Chi Minh.  <br>💻 I mainly work with **.NET / C#**, and I enjoy building applications with clean architecture and good practices.  <br><br>👯 I’m looking to collaborate on **.NET projects** and open-source contributions.  <br>
 
 
 ## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/legiang300304/) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/lg_3003) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:legiang30032004@gmail.com) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A66C2.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/URL-MOI-CUA-ANH/) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:legiang30032004@gmail.com)
+
 
 # 💻 Tech Stack
 
